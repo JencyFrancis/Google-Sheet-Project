@@ -1,20 +1,21 @@
-# Superhero Hub | Google Sheets Sales Dashboard
-I built this dashboard in Google Sheets to practise working with sales data and presenting it in a more visual way.
-The dataset was based on a fictional store selling superhero hoodies and T shirts. It had around 336 sales records from 2023 and 2024, covering product category, state, month, units sold, revenue and profit.
+**Superhero Hub: Google Sheets Sales Dashboard**
 
-## Project link: https://drive.google.com/drive/folders/1wzm8lWHnq2KUtuhyRrMDp0SEQPfDrsZ2
+This was a practice project. I wanted to get better at working with sales data and turning it into something you can actually click around in, so I built a dashboard in Google Sheets. The data is made up: a pretend store selling superhero hoodies and T shirts, with about 336 sales records across 2023 and 2024. Each row has the product category, state, month, units sold, revenue and profit.
 
-## What I worked on:
-I started with the raw data and added a Year column using the YEAR() formula. Then I set up a separate sheet for the dashboard itself, with a title and logo at the top.
-I wanted the dashboard to be interactive, so I added slicers for year, product category and state. Changing a filter updates the sales figures and charts straight away.
-The dashboard includes scorecards for total units sold, revenue and profit, a line chart showing how revenue moved month by month, and a column chart comparing revenue across states. There is also a pivot table comparing hoodie and T shirt sales across both years, and a US map showing units sold by state.
-A few of the charts needed pivot tables behind them before they would display properly, so I spent some time working that out. I also tidied up the colours, background and gridlines to give everything a cleaner look.
+You can see the finished dashboard in my [Google Drive folder](https://drive.google.com/drive/folders/1wzm8lWHnq2KUtuhyRrMDp0SEQPfDrsZ2).
 
-## What I picked up along the way
-I had not used all of these Google Sheets features together before, so this project helped me see how slicers, pivot tables and charts work with each other.
-Getting the charts to show the right information was not always straightforward. Aggregating the data and organising the pivot tables properly made a big difference.
+**How I built it**
 
-## Tools and skills
-Google Sheets, the YEAR() formula, pivot tables, slicers, data visualisation, scorecards, line charts, column charts and geo maps.
+I began with the raw data and added a Year column using the YEAR() formula, since I knew I'd want to filter by year later. After that I made a separate sheet for the dashboard and gave it a title and logo.
 
-The data was fictional, but it was a useful way to get more comfortable analysing sales information and building dashboards.
+The part I cared about most was making it interactive, so I added slicers for year, product category and state. When I change one, everything on the page updates. The dashboard has scorecards for total units sold, revenue and profit, a line chart of revenue by month, a column chart comparing revenue across states, a pivot table putting hoodies and T shirts side by side for both years, and a US map showing units sold by state.
+
+Quite a few of the charts wouldn't show the right thing until I put a pivot table behind them, so that took some trial and error. Once that was sorted I spent a while on the look of it, changing the colours, background and gridlines until it felt cleaner.
+
+**What I learned**
+
+I'd used some of these features on their own before, but never all together. Building this showed me how slicers, pivot tables and charts depend on each other. The biggest lesson was that a chart is only as good as the data feeding it. Once I aggregated things properly and set up the pivot tables sensibly, the charts started behaving.
+
+**Tools**
+
+Google Sheets, YEAR() formula, pivot tables, slicers, scorecards, line charts, column charts and geo maps.
