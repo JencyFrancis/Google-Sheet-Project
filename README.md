@@ -1,6 +1,7 @@
 # Superhero Hub: Interactive Dashboard in Google Sheets
 
 This is an interactive sales dashboard built entirely in Google Sheets. I started with raw sales data for a fictional company that sells superhero hoodies and T shirts, and turned it into a dashboard with charts, pivot tables, and slicers that filter everything at once.
+Link to the project: https://drive.google.com/drive/folders/1wzm8lWHnq2KUtuhyRrMDp0SEQPfDrsZ2
 
 ## About the data
 
