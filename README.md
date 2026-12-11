@@ -1,43 +1,20 @@
-# Superhero Hub: Interactive Sales Dashboard in Google Sheets
+# Superhero Hub | Google Sheets Sales Dashboard
+I built this dashboard in Google Sheets to practise working with sales data and presenting it in a more visual way.
+The dataset was based on a fictional store selling superhero hoodies and T shirts. It had around 336 sales records from 2023 and 2024, covering product category, state, month, units sold, revenue and profit.
 
-For this project, I used Google Sheets to turn a set of raw sales data into an interactive dashboard for a fictional superhero clothing store selling hoodies and T shirts.
+## Project link: https://drive.google.com/drive/folders/1wzm8lWHnq2KUtuhyRrMDp0SEQPfDrsZ2
 
-The aim was to make the sales information easier to understand by presenting it through charts, pivot tables and interactive filters.
+## What I worked on:
+I started with the raw data and added a Year column using the YEAR() formula. Then I set up a separate sheet for the dashboard itself, with a title and logo at the top.
+I wanted the dashboard to be interactive, so I added slicers for year, product category and state. Changing a filter updates the sales figures and charts straight away.
+The dashboard includes scorecards for total units sold, revenue and profit, a line chart showing how revenue moved month by month, and a column chart comparing revenue across states. There is also a pivot table comparing hoodie and T shirt sales across both years, and a US map showing units sold by state.
+A few of the charts needed pivot tables behind them before they would display properly, so I spent some time working that out. I also tidied up the colours, background and gridlines to give everything a cleaner look.
 
-**Project link:** [View Superhero Hub on Google Drive](https://drive.google.com/drive/folders/1wzm8lWHnq2KUtuhyRrMDp0SEQPfDrsZ2)
+## What I picked up along the way
+I had not used all of these Google Sheets features together before, so this project helped me see how slicers, pivot tables and charts work with each other.
+Getting the charts to show the right information was not always straightforward. Aggregating the data and organising the pivot tables properly made a big difference.
 
-## About the Data
+## Tools and skills
+Google Sheets, the YEAR() formula, pivot tables, slicers, data visualisation, scorecards, line charts, column charts and geo maps.
 
-The dataset contains around 336 sales records from 2023 and 2024. It includes information about product categories, states, months, units sold, revenue and profit.
-
-## What I Did
-
-1. Added a Year column using the `YEAR()` formula to make it easier to filter sales by year.
-2. Created a separate dashboard sheet with a title banner and logo.
-3. Added three slicers for year, product category and state. This allows users to filter the dashboard and see how the figures change.
-4. Created several charts to make the data easier to explore:
-   * Scorecards showing total units sold, revenue and profit.
-   * A line chart showing monthly revenue, including a trend line.
-   * A column chart comparing revenue across different states.
-5. Created pivot tables to support two additional visualisations:
-   * A comparison of hoodie and T shirt sales across 2023 and 2024.
-   * A map of the United States showing units sold in each state.
-6. Finished by adjusting the colours, formatting and layout, and removing gridlines to give the dashboard a cleaner look.
-
-## What I Learned
-
-While working on this project, I became more familiar with using slicers, pivot tables and different chart types in Google Sheets.
-
-I also learned that slicers work more reliably with pivot tables when they are on the same sheet, and that using aggregated data makes charts much easier to read.
-
-Another useful thing I picked up was how to reuse existing charts rather than creating every chart from scratch. This saved time and made it easier to keep the dashboard consistent.
-
-## Skills Used
-
-Google Sheets, formulas, data cleaning, pivot tables, slicers, scorecards, line charts, column charts, geo maps and dashboard design.
-
-## Final Thoughts
-
-This project gave me practical experience in working with raw data and presenting it in a way that is easier to understand and explore.
-
-The dataset was fictional and provided for practice, but the skills I developed could be applied to real sales data as well. There is still room to improve the dashboard by adding more visualisations, such as profit by product category, or testing it with a different dataset.
+The data was fictional, but it was a useful way to get more comfortable analysing sales information and building dashboards.
